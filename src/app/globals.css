@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --foreground: #fafafa;
+  --background: #09090b;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+}
